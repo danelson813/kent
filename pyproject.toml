@@ -1,0 +1,13 @@
+[project]
+name = "kent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "bs4>=0.0.2",
+    "duckdb>=1.4.1",
+    "fake-useragent>=2.2.0",
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+]
